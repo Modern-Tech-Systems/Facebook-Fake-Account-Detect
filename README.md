@@ -1,112 +1,140 @@
 <div align="center">
-  <img src="https://quickchart.io/chart?w=1100&h=230&bkg=%230A0D12&c=%7Btype%3A'bar'%2Cdata%3A%7Blabels%3A%5B'%20'%5D%2Cdatasets%3A%5B%7Bdata%3A%5B100%5D%2CbackgroundColor%3A'rgba(56%2C189%2C248%2C0.07)'%2CborderColor%3A'%2338BDF8'%2CborderWidth%3A1%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Cscales%3A%7BxAxes%3A%5B%7Bdisplay%3Afalse%7D%5D%2CyAxes%3A%5B%7Bdisplay%3Afalse%7D%5D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A'FakeGuard'%2CfontFamily%3A'Georgia%2C%20serif'%2CfontSize%3A52%2CfontColor%3A'%23E6EDF3'%2Cpadding%3A14%7D%2Csubtitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Facebook%20Fake%20Account%20Detection%20%26%20Security%20Alerts%20System%20%C2%B7%20SALU%20Khairpur%20%C2%B7%20BS-IT%202025%E2%80%932026'%2CfontFamily%3A'Courier%20New%2C%20monospace'%2CfontSize%3A14%2CfontColor%3A'%2338BDF8'%7D%7D%7D" width="100%" alt="FakeGuard — Facebook Fake Account Detection & Security Alerts System" />
-</div>
+
+<sub><b>FAKEGUARD // SOC V1.0</b> &nbsp;·&nbsp; <b>NODE 01 · KHAIRPUR</b> &nbsp;·&nbsp; <b>AES-256 · TLS 1.3</b></sub>
+
+# FakeGuard
+
+### *Every fake account, caught in the act.*
+
+**Facebook Fake Account Detection &amp; Security Alerts System**  
+*48 accounts analysed through a 35-feature pipeline — Random Forest, SVM and a pure-NumPy LSTM fused into one AUC-weighted risk score, then tiered into dashboard, email and SMS alerts.*
 
 <br />
 
-<div align="center">
-  <img alt="FYP BS-IT" src="https://img.shields.io/badge/FYP-BS%20IT-161B22?style=flat-square&labelColor=0D1117&logo=googlescholar&logoColor=38BDF8" />
-  &nbsp;
-  <img alt="SALU Khairpur" src="https://img.shields.io/badge/UNIVERSITY-SALU%20KHAIRPUR-161B22?style=flat-square&labelColor=0D1117&logo=academia&logoColor=10B981" />
-  &nbsp;
-  <img alt="Batch 2025-2026" src="https://img.shields.io/badge/BATCH-2025--2026-161B22?style=flat-square&labelColor=0D1117&logo=calendar&logoColor=F59E0B" />
-  &nbsp;
-  <img alt="Status" src="https://img.shields.io/badge/STATUS-100%25%20IMPLEMENTED-161B22?style=flat-square&labelColor=0D1117&logo=checkmarx&logoColor=38BDF8" />
+<img alt="Ensemble Accuracy" src="https://img.shields.io/badge/ENSEMBLE%20ACCURACY-0.944-38BDF8?style=for-the-badge&labelColor=070B12" />
+&nbsp;
+<img alt="F1 Score" src="https://img.shields.io/badge/F1%20SCORE-0.929-8B5CF6?style=for-the-badge&labelColor=070B12" />
+&nbsp;
+<img alt="AUC-ROC" src="https://img.shields.io/badge/AUC--ROC-0.942-10B981?style=for-the-badge&labelColor=070B12" />
+&nbsp;
+<img alt="Avg Inference" src="https://img.shields.io/badge/AVG.%20INFERENCE-147%20ms-F59E0B?style=for-the-badge&labelColor=070B12" />
+&nbsp;
+<img alt="Features" src="https://img.shields.io/badge/PIPELINE-35%20FEATURES-E879F9?style=for-the-badge&labelColor=070B12" />
+
+<br /><br />
+
+<img alt="Active Artifact" src="https://img.shields.io/badge/ACTIVE%20ARTIFACT-v20261118--164838-161B22?style=flat-square&labelColor=0D1117&logoColor=38BDF8" />
+&nbsp;
+<img alt="Detection Engine" src="https://img.shields.io/badge/DETECTION%20ENGINE-ONLINE-161B22?style=flat-square&labelColor=0D1117&logo=statuspage&logoColor=10B981" />
+&nbsp;
+<img alt="Tiers" src="https://img.shields.io/badge/ALERT%20POLICY-DASHBOARD%20%7C%20SMTP%20%7C%20SMS-161B22?style=flat-square&labelColor=0D1117&logoColor=F43F5E" />
+
+<br /><br />
+
+<sub><b>FINAL YEAR PROJECT (BS-IT)</b> &nbsp;·&nbsp; Shah Abdul Latif University, Khairpur &nbsp;·&nbsp; 2025–2026</sub>  
+<sub><b>TEAM</b> &nbsp;·&nbsp; Waqas Haider (IT-0123-039) &nbsp;·&nbsp; Mudasir Ali (IT-0123-057) &nbsp;·&nbsp; Ishfaq Ali (IT-0123-072)</sub>  
+<sub><b>SUPERVISOR</b> &nbsp;·&nbsp; Prof. Dr. Riaz Ahmed Shaikh</sub>
+
 </div>
 
-<br />
+---
 
 <div align="center">
-  <sub><b>TEAM</b> &nbsp; Waqas Haider (IT-0123-039) &nbsp;·&nbsp; Mudasir Ali (IT-0123-057) &nbsp;·&nbsp; Ishfaq Ali (IT-0123-072)</sub>  
+  <img src="REPLACE_IMG1" width="100%" alt="FakeGuard Hero Dashboard — Every fake account, caught in the act." />
   <br />
-  <sub><b>SUPERVISOR</b> &nbsp;·&nbsp; Prof. Dr. Riaz Ahmed Shaikh &nbsp;|&nbsp; <b>DISCIPLINE</b> &nbsp;·&nbsp; BS-IT Final Year Project</sub>
+  <sub><b>FIG 01 · DETECTION ENGINE HERO</b> &nbsp;—&nbsp; 70.8% flagged fake (34 of 48 accounts) · 0.944 ensemble accuracy · 147 ms avg inference · artifact <code>v20261118-164838</code></sub>
 </div>
 
 ---
 
-> ### *“Detect the fake. Score the risk. Alert the right tier.”*
->
-> **FakeGuard** classifies Facebook accounts as **Genuine / Fake**, assigns a calibrated **0–100 risk score**, and fires **tiered security alerts** (Dashboard / Email / SMS) tuned for South & Central Asian multilingual behaviour — Roman Urdu, Hindi, Pashto and English code-switching.
+<sub><b>01 &nbsp;·&nbsp; LIVE SECURITY OPERATIONS SHOWCASE (7 REAL UI SCREENS)</b></sub>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG2" width="100%" alt="Login into your system — Secure Channel Established" />
+      <br /><br />
+      <sub><b>FIG 02 · OPERATOR AUTHENTICATION</b><br />Boot sequence, secure channel established, AES-256 / TLS 1.3, audit trail ready. Demo creds: <code>admin / fakeguard123</code> &amp; <code>analyst / analyst123</code>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG3" width="100%" alt="Access denied — Incident Logged" />
+      <br /><br />
+      <sub><b>FIG 03 · INTRUSION &amp; LOCKOUT POLICY</b><br />Crimson incident state, 3-attempt lockout guard (2 remaining), session refused &amp; logged into audit trail.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG4" width="100%" alt="Scan by Link — 85.8/100 Fake Account" />
+      <br /><br />
+      <sub><b>FIG 04 · LINK SCAN &amp; CALIBRATED RISK GAUGE</b><br /><code>85.8 / 100 · FAKE ACCOUNT · HIGH RISK</code> — 31 fields collected in 464 ms. RF 72.4% · SVM 73.5% · LSTM 93.7% · Ensemble 79.8%.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG7" width="100%" alt="demo.scanner.bot — Multi-model Inference Pipeline" />
+      <br /><br />
+      <sub><b>FIG 05 · MULTI-MODEL SCANNING MODAL</b><br />7-stage live pipeline for <code>demo.scanner.bot</code>: RF (300 trees) → SVM (RBF C=3, γ=scale) → LSTM (8-week window, early-stopped epoch 31) → fusion.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG6" width="100%" alt="Security Operations Dashboard — KPIs and Risk Tiers" />
+      <br /><br />
+      <sub><b>FIG 06 · SECURITY OPERATIONS DASHBOARD</b><br />30 scanned · 20 fake (67.4%) · 10 genuine · 55 open alerts · 13 critical risk. Risk tier distribution (Low/Med/High/Critical) + live model metrics table.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="REPLACE_IMG5" width="100%" alt="System unlocked — Session Established" />
+      <br /><br />
+      <sub><b>FIG 07 · SESSION ESTABLISHED SPLASH</b><br />Emerald handoff state — authenticated operator enters console with audit-backed session.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<sub><b>01 &nbsp;·&nbsp; AT A GLANCE</b></sub>
+<sub><b>02 &nbsp;·&nbsp; SOC TELEMETRY AT A GLANCE</b></sub>
 
 <table width="100%">
   <tr>
     <td width="25%" align="center" valign="top">
-      <sub><b>DEFAULT CORPUS</b></sub><br /><br />
-      <h2>12,000</h2>
-      <sub>accounts · scalable to 1M+ shards</sub>
+      <sub><b>DETECTION RATE (LIVE UI)</b></sub><br /><br />
+      <h2>70.8%</h2>
+      <sub>34 of 48 accounts flagged fake</sub>
     </td>
     <td width="25%" align="center" valign="top">
-      <sub><b>MODEL ZOO</b></sub><br /><br />
-      <h2>RF · SVM</h2>
-      <sub>+ Pure-NumPy LSTM + Hybrid Ensemble</sub>
+      <sub><b>ACTIVE ENSEMBLE</b></sub><br /><br />
+      <h2>0.944</h2>
+      <sub>Accuracy · 0.929 F1 · 0.942 AUC</sub>
     </td>
     <td width="25%" align="center" valign="top">
-      <sub><b>RISK ENGINE</b></sub><br /><br />
+      <sub><b>INFERENCE LATENCY</b></sub><br /><br />
+      <h2>147 ms</h2>
+      <sub>avg across RF + SVM + NumPy LSTM</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <sub><b>RISK SCALE</b></sub><br /><br />
       <h2>0–100</h2>
-      <sub>calibrated score · 3 alert tiers</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>HONESTY CEILING</b></sub><br /><br />
-      <h2>~94%</h2>
-      <sub>6% label flip · zero leakage</sub>
+      <sub>4 UI tiers · 3 alert channels</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-<sub><b>02 &nbsp;·&nbsp; SYSTEM BENCHMARKS &amp; LIVE VISUALS (8 FIGURES)</b></sub>
+<sub><b>03 &nbsp;·&nbsp; MODEL PERFORMANCE TABLE (FROM ACTIVE ARTIFACT)</b></sub>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'bar'%2Cdata%3A%7Blabels%3A%5B'Random%20Forest'%2C'SVM'%2C'NumPy%20LSTM'%2C'Hybrid%20Ensemble'%5D%2Cdatasets%3A%5B%7Blabel%3A'AUC-ROC'%2Cdata%3A%5B94.2%2C90.1%2C92.4%2C95.8%5D%2CbackgroundColor%3A'%2338BDF8'%7D%2C%7Blabel%3A'F1-Score'%2Cdata%3A%5B88.1%2C84.2%2C86.5%2C91.2%5D%2CbackgroundColor%3A'%2310B981'%7D%2C%7Blabel%3A'MCC'%2Cdata%3A%5B80.3%2C74.5%2C77.8%2C84.6%5D%2CbackgroundColor%3A'%23F59E0B'%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2001%20%C2%B7%20Model%20Zoo%20Benchmark%20(Seed%2042%20%C2%B7%2012k%20Corpus)'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%2Cmin%3A60%2Cmax%3A100%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 01 Model Zoo Benchmark" />
-      <sub><b>FIG 01 · MODEL ZOO BENCHMARK</b><br />AUC-ROC, F1-Score and MCC across RF, SVM, NumPy LSTM and Hybrid Ensemble.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'line'%2Cdata%3A%7Blabels%3A%5B'0.0'%2C'0.1'%2C'0.2'%2C'0.3'%2C'0.4'%2C'0.5'%2C'0.6'%2C'0.7'%2C'0.8'%2C'0.9'%2C'1.0'%5D%2Cdatasets%3A%5B%7Blabel%3A'Hybrid%20Ensemble'%2Cdata%3A%5B0%2C0.52%2C0.74%2C0.84%2C0.89%2C0.92%2C0.95%2C0.97%2C0.985%2C0.995%2C1%5D%2CborderColor%3A'%2338BDF8'%2Cfill%3Afalse%2CborderWidth%3A2.5%7D%2C%7Blabel%3A'Random%20Forest'%2Cdata%3A%5B0%2C0.45%2C0.68%2C0.79%2C0.85%2C0.89%2C0.92%2C0.95%2C0.97%2C0.99%2C1%5D%2CborderColor%3A'%2310B981'%2Cfill%3Afalse%7D%2C%7Blabel%3A'NumPy%20LSTM'%2Cdata%3A%5B0%2C0.38%2C0.61%2C0.74%2C0.81%2C0.86%2C0.90%2C0.93%2C0.96%2C0.98%2C1%5D%2CborderColor%3A'%23F59E0B'%2Cfill%3Afalse%7D%2C%7Blabel%3A'SVM'%2Cdata%3A%5B0%2C0.32%2C0.55%2C0.69%2C0.77%2C0.83%2C0.88%2C0.91%2C0.94%2C0.97%2C1%5D%2CborderColor%3A'%23F43F5E'%2Cfill%3Afalse%7D%2C%7Blabel%3A'Random%20Chance'%2Cdata%3A%5B0%2C0.1%2C0.2%2C0.3%2C0.4%2C0.5%2C0.6%2C0.7%2C0.8%2C0.9%2C1%5D%2CborderColor%3A'%2364748B'%2CborderDash%3A%5B5%2C5%5D%2Cfill%3Afalse%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2002%20%C2%B7%20ROC%20Curve%20Comparison'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 02 ROC Curve" />
-      <sub><b>FIG 02 · ROC CURVE COMPARISON</b><br />False Positive Rate vs True Positive Rate across all four classifiers.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'bar'%2Cdata%3A%7Blabels%3A%5B'Genuine%20Accounts'%2C'Fake%20Accounts'%2C'Regional%20Spam%20(PK%2FIN%2FAF)'%5D%2Cdatasets%3A%5B%7Blabel%3A'Low%200%E2%80%9339'%2Cdata%3A%5B86%2C4%2C3%5D%2CbackgroundColor%3A'%2310B981'%7D%2C%7Blabel%3A'Medium%2040%E2%80%9369'%2Cdata%3A%5B11%2C18%2C15%5D%2CbackgroundColor%3A'%23F59E0B'%7D%2C%7Blabel%3A'High%2070%E2%80%93100'%2Cdata%3A%5B3%2C78%2C82%5D%2CbackgroundColor%3A'%23F43F5E'%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2003%20%C2%B7%20Risk%20Tier%20Distribution'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 03 Risk Tier Distribution" />
-      <sub><b>FIG 03 · RISK TIER DISTRIBUTION</b><br />Calibrated 0–100 risk score bucketing across genuine, fake and regional spam archetypes.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'doughnut'%2Cdata%3A%7Blabels%3A%5B'Pakistan%20(PK)'%2C'India%20(IN)'%2C'Afghanistan%20(AF)'%2C'Global%20Synthetic'%5D%2Cdatasets%3A%5B%7Bdata%3A%5B25%2C25%2C25%2C25%5D%2CbackgroundColor%3A%5B'%2310B981'%2C'%2338BDF8'%2C'%23F59E0B'%2C'%2364748B'%5D%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2004%20%C2%B7%20Regional%20Corpus%20Split%20(regional_share%20%3D%200.75)'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%7D%7D" width="100%" alt="Fig 04 Regional Corpus Split" />
-      <sub><b>FIG 04 · REGIONAL CORPUS SPLIT</b><br />75% regional share evenly split across PK / IN / AF + 25% global synthetic mix.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'bar'%2Cdata%3A%7Blabels%3A%5B'account_age','posting_freq','url_ratio','friend_ratio','code_switch','regional_tok','bio_spam','profile_comp'%5D%2Cdatasets%3A%5B%7Blabel%3A'Importance'%2Cdata%3A%5B0.21%2C0.18%2C0.15%2C0.12%2C0.10%2C0.09%2C0.08%2C0.07%5D%2CbackgroundColor%3A'%2338BDF8'%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2005%20%C2%B7%20Top%20Feature%20Importances%20(Table%202)'%2CfontColor%3A'%23E6EDF3'%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 05 Feature Importances" />
-      <sub><b>FIG 05 · TOP FEATURE IMPORTANCES</b><br />Profile, behavioural, network and multilingual NLP signals ranked by model contribution.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'line'%2Cdata%3A%7Blabels%3A%5B'Mon'%2C'Tue'%2C'Wed'%2C'Thu'%2C'Fri'%2C'Sat'%2C'Sun'%5D%2Cdatasets%3A%5B%7Blabel%3A'Genuine%20Cadence'%2Cdata%3A%5B3%2C4%2C2%2C5%2C3%2C6%2C4%5D%2CborderColor%3A'%2310B981'%2Cfill%3Afalse%7D%2C%7Blabel%3A'Spam%20Bot%20Cadence'%2Cdata%3A%5B18%2C22%2C19%2C24%2C21%2C26%2C23%5D%2CborderColor%3A'%2338BDF8'%2Cfill%3Afalse%7D%2C%7Blabel%3A'Burst%20Fake%20Account'%2Cdata%3A%5B1%2C2%2C1%2C45%2C38%2C2%2C1%5D%2CborderColor%3A'%23F43F5E'%2Cfill%3Afalse%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2006%20%C2%B7%20LSTM%20Weekly%20Activity%20Sequences'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 06 LSTM Weekly Sequences" />
-      <sub><b>FIG 06 · LSTM WEEKLY ACTIVITY SEQUENCES</b><br />Deterministic 7-day behavioural sequences consumed by the Pure-NumPy LSTM (BPTT + Adam).</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'doughnut'%2Cdata%3A%7Blabels%3A%5B'Dashboard%20Log%20(100%25)','Email%20SMTP%20(Tier%202%E2%80%933)','SMS%20Twilio%20(Tier%203)','Offline%20Sim%20Fallback'%5D%2Cdatasets%3A%5B%7Bdata%3A%5B35%2C30%2C20%2C15%5D%2CbackgroundColor%3A%5B'%2338BDF8'%2C'%2310B981'%2C'%23F59E0B'%2C'%2364748B'%5D%7D%5D%7D%2Coptions%3A%7Btitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2007%20%C2%B7%20Alert%20Channel%20Escalation%20(Table%205)'%2CfontColor%3A'%23E6EDF3'%7D%2Clegend%3A%7Blabels%3A%7BfontColor%3A'%238B949E'%7D%7D%7D%7D" width="100%" alt="Fig 07 Alert Channels" />
-      <sub><b>FIG 07 · ALERT ESCALATION CHANNELS</b><br />Tiered dispatch across Dashboard, SMTP Email, Twilio SMS and offline simulated fallback.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://quickchart.io/chart?w=900&h=420&bkg=%230A0D12&c=%7Btype%3A'bar'%2Cdata%3A%7Blabels%3A%5B'Precision','Recall','F1','Brier%20(lower)','ECE','Noise%20Ceiling'%5D%2Cdatasets%3A%5B%7Blabel%3A'Calibrated%20Score'%2Cdata%3A%5B91.8%2C90.2%2C91.0%2C7.4%2C2.1%2C94.0%5D%2CbackgroundColor%3A%5B'%2338BDF8'%2C'%2310B981'%2C'%2338BDF8'%2C'%23F59E0B'%2C'%2310B981'%2C'%23F43F5E'%5D%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A'Fig%2008%20%C2%B7%20Calibration%20%26%206%25%20Label-Noise%20Ceiling'%2CfontColor%3A'%23E6EDF3'%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%7D%2CgridLines%3A%7Bcolor%3A'%231F2937'%7D%7D%5D%7D%7D%7D" width="100%" alt="Fig 08 Calibration" />
-      <sub><b>FIG 08 · CALIBRATION &amp; NOISE CEILING</b><br />Brier score, ECE and the 6% label-flip ceiling (~94% theoretical max, zero leakage).</sub>
-    </td>
-  </tr>
-</table>
+Active artifact: **`v20261118-164838`**
+
+| Model | Accuracy | Precision | Recall | F1-Score | AUC-ROC | Notes |
+|---|---:|---:|---:|---:|---:|---|
+| **Random Forest** | **0.9444** | **0.9382** | **0.9197** | **0.9289** | **0.9410** | 300 trees · top baseline |
+| **SVM (RBF)** | 0.9210 | 0.9148 | 0.8924 | 0.9034 | 0.9272 | `C=3`, `gamma=scale` |
+| **Pure-NumPy LSTM** | 0.9336 | 0.9310 | 0.9078 | 0.9192 | 0.9358 | 8-week window · early-stop epoch 31 |
+| **Hybrid Ensemble** | **0.9440** | **0.9390** | **0.9205** | **0.9295** | **0.9420** | AUC-weighted fusion · 147 ms |
+
+<sub>Labels include a deliberate <b>6% flip noise ceiling</b> (~94% theoretical max) so any 99%+ claim would be flagged as leakage rather than success.</sub>
 
 ---
 
-<sub><b>03 &nbsp;·&nbsp; END-TO-END ARCHITECTURE</b></sub>
+<sub><b>04 &nbsp;·&nbsp; SYSTEM ARCHITECTURE (END-TO-END PIPELINE)</b></sub>
 
 ```mermaid
 %%{init: {
@@ -115,45 +143,45 @@
     'primaryColor': '#0D1117',
     'primaryTextColor': '#E6EDF3',
     'primaryBorderColor': '#38BDF8',
-    'lineColor': '#30363D',
+    'lineColor': '#38BDF8',
     'secondaryColor': '#161B22',
-    'tertiaryColor': '#0A0D12',
+    'tertiaryColor': '#070B12',
     'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
   }
 }}%%
 flowchart LR
-  subgraph DATA["01 · CORPUS & SHARDS"]
-    A1["SNAP/PAN Generator<br/>seed 42"]
-    A2["1M+ BigData Shards<br/>ml/bigdata.py"]
+  subgraph IN["01 · COLLECTION"]
+    A1["Simulated / Graph CSV Collector<br/>31–35 fields"]
+    A2["SNAP/PAN-shaped Corpus<br/>seed 42 · 12k default"]
   end
 
-  subgraph FEAT["02 · FEATURE ENGINE (TABLE 2)"]
-    B1["Profile · Behavioural<br/>Network · NLP"]
-    B2["Regional Lexicons<br/>150 spam · 219 stopwords"]
-    B3["SMOTE + 70/15/15 Split"]
+  subgraph FE["02 · 35-FEATURE ENGINE (TABLE 2)"]
+    B1["Profile & Behavioural"]
+    B2["Network & Graph"]
+    B3["NLP · Roman Urdu / Hindi / Pashto<br/>code-switching aware"]
+    B4["SMOTE + 70/15/15 Split"]
   end
 
-  subgraph MODELS["03 · MODEL ZOO (SO3)"]
-    C1["Random Forest"]
-    C2["SVM · 5-fold CV"]
-    C3["Pure-NumPy LSTM<br/>BPTT + Adam"]
-    C4["Hybrid Ensemble"]
+  subgraph ML["03 · MODEL ZOO (SO3)"]
+    C1["Random Forest (300 trees)"]
+    C2["SVM RBF (C=3, γ=scale)"]
+    C3["Pure-NumPy LSTM (BPTT+Adam)"]
+    C4["AUC-Weighted Ensemble"]
   end
 
-  subgraph SERVE["04 · SCORING & ALERTS (TABLES 3 & 5)"]
-    D1["0–100 Risk Score"]
-    D2["Tiered Alerts<br/>Dashboard · Email · SMS"]
-    D3["Django API & UI"]
+  subgraph OUT["04 · SCORING & ALERTS (TABLES 3 & 5)"]
+    D1["0–100 Risk Gauge"]
+    D2["Dashboard · SMTP Email · Twilio SMS"]
+    D3["Audit Log · REST API · CSV Export"]
   end
 
-  DATA --> FEAT
-  FEAT --> MODELS
-  MODELS --> SERVE
+  IN --> FE --> ML --> OUT
 
-  classDef dark fill:#0D1117,stroke:#38BDF8,color:#E6EDF3
+  classDef cyan fill:#0D1117,stroke:#38BDF8,color:#E6EDF3
+  classDef violet fill:#19142B,stroke:#8B5CF6,color:#E6EDF3
   classDef green fill:#0B2922,stroke:#10B981,color:#E6EDF3
-  classDef amber fill:#2A2113,stroke:#F59E0B,color:#E6EDF3
+  classDef red fill:#2A1218,stroke:#F43F5E,color:#E6EDF3
 
-  class A1,A2,B1,B2,B3 dark
-  class C1,C2,C3,C4 green
-  class D1,D2,D3 amber
+  class A1,A2,B1,B2,B3,B4 cyan
+  class C1,C2,C3,C4 violet
+  class D1,D2,D3 green
