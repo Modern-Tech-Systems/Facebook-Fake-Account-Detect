@@ -2,7 +2,9 @@
 
 <sub><b>FAKEGUARD // SOC V1.0</b> &nbsp;·&nbsp; <b>NODE 01 · KHAIRPUR</b> &nbsp;·&nbsp; <b>AES-256 · TLS 1.3</b></sub>
 
-# FakeGuard
+<br />
+
+# <span>FakeGuard</span>
 
 ### *Every fake account, caught in the act.*
 
@@ -11,23 +13,13 @@
 
 <br />
 
-<img alt="Ensemble Accuracy" src="https://img.shields.io/badge/ENSEMBLE%20ACCURACY-0.944-38BDF8?style=for-the-badge&labelColor=070B12" />
+<img alt="Detection Engine Online" src="https://img.shields.io/badge/DETECTION%20ENGINE-ONLINE-161B22?style=for-the-badge&labelColor=0D1117&logo=statuspage&logoColor=10B981" />
 &nbsp;
-<img alt="F1 Score" src="https://img.shields.io/badge/F1%20SCORE-0.929-8B5CF6?style=for-the-badge&labelColor=070B12" />
+<img alt="Active Artifact" src="https://img.shields.io/badge/ARTIFACT-v20261118--164838-161B22?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=38BDF8" />
 &nbsp;
-<img alt="AUC-ROC" src="https://img.shields.io/badge/AUC--ROC-0.942-10B981?style=for-the-badge&labelColor=070B12" />
+<img alt="Pipeline" src="https://img.shields.io/badge/PIPELINE-35%20FEATURES-161B22?style=for-the-badge&labelColor=0D1117&logo=python&logoColor=E879F9" />
 &nbsp;
-<img alt="Avg Inference" src="https://img.shields.io/badge/AVG.%20INFERENCE-147%20ms-F59E0B?style=for-the-badge&labelColor=070B12" />
-&nbsp;
-<img alt="Features" src="https://img.shields.io/badge/PIPELINE-35%20FEATURES-E879F9?style=for-the-badge&labelColor=070B12" />
-
-<br /><br />
-
-<img alt="Active Artifact" src="https://img.shields.io/badge/ACTIVE%20ARTIFACT-v20261118--164838-161B22?style=flat-square&labelColor=0D1117&logoColor=38BDF8" />
-&nbsp;
-<img alt="Detection Engine" src="https://img.shields.io/badge/DETECTION%20ENGINE-ONLINE-161B22?style=flat-square&labelColor=0D1117&logo=statuspage&logoColor=10B981" />
-&nbsp;
-<img alt="Tiers" src="https://img.shields.io/badge/ALERT%20POLICY-DASHBOARD%20%7C%20SMTP%20%7C%20SMS-161B22?style=flat-square&labelColor=0D1117&logoColor=F43F5E" />
+<img alt="Alerts" src="https://img.shields.io/badge/ALERTS-DASHBOARD%20%7C%20SMTP%20%7C%20SMS-161B22?style=for-the-badge&labelColor=0D1117&logo=twilio&logoColor=F43F5E" />
 
 <br /><br />
 
@@ -39,102 +31,56 @@
 
 ---
 
-<div align="center">
-  <img src="REPLACE_IMG1" width="100%" alt="FakeGuard Hero Dashboard — Every fake account, caught in the act." />
-  <br />
-  <sub><b>FIG 01 · DETECTION ENGINE HERO</b> &nbsp;—&nbsp; 70.8% flagged fake (34 of 48 accounts) · 0.944 ensemble accuracy · 147 ms avg inference · artifact <code>v20261118-164838</code></sub>
-</div>
-
----
-
-<sub><b>01 &nbsp;·&nbsp; LIVE SECURITY OPERATIONS SHOWCASE (7 REAL UI SCREENS)</b></sub>
+<sub><b>01 &nbsp;·&nbsp; DETECTION ENGINE HERO — LIVE TELEMETRY</b></sub>
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG2" width="100%" alt="Login into your system — Secure Channel Established" />
-      <br /><br />
-      <sub><b>FIG 02 · OPERATOR AUTHENTICATION</b><br />Boot sequence, secure channel established, AES-256 / TLS 1.3, audit trail ready. Demo creds: <code>admin / fakeguard123</code> &amp; <code>analyst / analyst123</code>.</sub>
+    <td width="50%" align="center" valign="top">
+      <img src="https://quickchart.io/chart?w=520&h=360&bkg=%23070B12&c=%7Btype%3A'doughnut'%2Cdata%3A%7Blabels%3A%5B'Flagged%20Fake%20(70.8%25)','Genuine%20(29.2%25)'%5D%2Cdatasets%3A%5B%7Bdata%3A%5B70.8%2C29.2%5D%2CbackgroundColor%3A%5B'%23F43F5E'%2C'%231A2332'%5D%2CborderColor%3A%5B'%23FB7185'%2C'%23223047'%5D%2CborderWidth%3A2%7D%5D%7D%2Coptions%3A%7BcutoutPercentage%3A76%2Clegend%3A%7Bdisplay%3Atrue%2Cposition%3A'bottom'%2Clabels%3A%7BfontColor%3A'%238B949E'%2CfontSize%3A11%7D%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%5B'70.8%25%20FLAGGED%20FAKE'%2C'34%20OF%2048%20ACCOUNTS%20%C2%B7%20DETECTION%20ENGINE%20ONLINE'%5D%2CfontColor%3A'%23E6EDF3'%2CfontSize%3A15%7D%7D%7D" width="100%" alt="70.8% Flagged Fake Gauge" />
+      <br />
+      <sub><b>LIVE SOC GAUGE</b> — 70.8% flagged fake (34 of 48 accounts analysed)</sub>
     </td>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG3" width="100%" alt="Access denied — Incident Logged" />
-      <br /><br />
-      <sub><b>FIG 03 · INTRUSION &amp; LOCKOUT POLICY</b><br />Crimson incident state, 3-attempt lockout guard (2 remaining), session refused &amp; logged into audit trail.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG4" width="100%" alt="Scan by Link — 85.8/100 Fake Account" />
-      <br /><br />
-      <sub><b>FIG 04 · LINK SCAN &amp; CALIBRATED RISK GAUGE</b><br /><code>85.8 / 100 · FAKE ACCOUNT · HIGH RISK</code> — 31 fields collected in 464 ms. RF 72.4% · SVM 73.5% · LSTM 93.7% · Ensemble 79.8%.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG7" width="100%" alt="demo.scanner.bot — Multi-model Inference Pipeline" />
-      <br /><br />
-      <sub><b>FIG 05 · MULTI-MODEL SCANNING MODAL</b><br />7-stage live pipeline for <code>demo.scanner.bot</code>: RF (300 trees) → SVM (RBF C=3, γ=scale) → LSTM (8-week window, early-stopped epoch 31) → fusion.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG6" width="100%" alt="Security Operations Dashboard — KPIs and Risk Tiers" />
-      <br /><br />
-      <sub><b>FIG 06 · SECURITY OPERATIONS DASHBOARD</b><br />30 scanned · 20 fake (67.4%) · 10 genuine · 55 open alerts · 13 critical risk. Risk tier distribution (Low/Med/High/Critical) + live model metrics table.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="REPLACE_IMG5" width="100%" alt="System unlocked — Session Established" />
-      <br /><br />
-      <sub><b>FIG 07 · SESSION ESTABLISHED SPLASH</b><br />Emerald handoff state — authenticated operator enters console with audit-backed session.</sub>
+    <td width="50%" align="center" valign="top">
+      <img src="https://quickchart.io/chart?w=520&h=360&bkg=%23070B12&c=%7Btype%3A'horizontalBar'%2Cdata%3A%7Blabels%3A%5B'Random%20Forest','SVM%20(RBF)','LSTM%20(8-week)','ENSEMBLE'%5D%2Cdatasets%3A%5B%7Blabel%3AP(fake)%25%2Cdata%3A%5B72.4%2C73.5%2C93.7%2C79.8%5D%2CbackgroundColor%3A%5B'%2338BDF8'%2C'%238B5CF6'%2C'%23E879F9'%2C'%23F97316'%5D%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%5B'SCAN%20BY%20LINK%20%C2%B7%2085.8%2F100%20HIGH%20RISK'%2C'31%20FIELDS%20%C2%B7%20464%20ms%20%C2%B7%20demo.scanner.bot'%5D%2CfontColor%3A'%23E6EDF3'%2CfontSize%3A14%7D%2Cscales%3A%7BxAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%238B949E'%2Cmin%3A0%2Cmax%3A100%7D%2CgridLines%3A%7Bcolor%3A'%231E293B'%7D%7D%5D%2CyAxes%3A%5B%7Bticks%3A%7BfontColor%3A'%23E6EDF3'%7D%2CgridLines%3A%7Bdisplay%3Afalse%7D%7D%5D%7D%7D" width="100%" alt="Scan by Link Multi-Model Bars" />
+      <br />
+      <sub><b>SCAN MODAL TELEMETRY</b> — RF 72.4% · SVM 73.5% · LSTM 93.7% · Ensemble 79.8%</sub>
     </td>
   </tr>
 </table>
 
----
-
-<sub><b>02 &nbsp;·&nbsp; SOC TELEMETRY AT A GLANCE</b></sub>
-
 <table width="100%">
   <tr>
-    <td width="25%" align="center" valign="top">
-      <sub><b>DETECTION RATE (LIVE UI)</b></sub><br /><br />
-      <h2>70.8%</h2>
-      <sub>34 of 48 accounts flagged fake</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>ACTIVE ENSEMBLE</b></sub><br /><br />
+    <td width="20%" align="center" valign="top">
+      <sub><b>ENSEMBLE ACCURACY</b></sub><br />
       <h2>0.944</h2>
-      <sub>Accuracy · 0.929 F1 · 0.942 AUC</sub>
+      <sub>active artifact</sub>
     </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>INFERENCE LATENCY</b></sub><br /><br />
+    <td width="20%" align="center" valign="top">
+      <sub><b>F1 SCORE</b></sub><br />
+      <h2>0.929</h2>
+      <sub>balanced class</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <sub><b>AUC-ROC</b></sub><br />
+      <h2>0.942</h2>
+      <sub>calibrated ranking</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <sub><b>AVG INFERENCE</b></sub><br />
       <h2>147 ms</h2>
-      <sub>avg across RF + SVM + NumPy LSTM</sub>
+      <sub>end-to-end scan</sub>
     </td>
-    <td width="25%" align="center" valign="top">
-      <sub><b>RISK SCALE</b></sub><br /><br />
-      <h2>0–100</h2>
-      <sub>4 UI tiers · 3 alert channels</sub>
+    <td width="20%" align="center" valign="top">
+      <sub><b>FEATURE DIMS</b></sub><br />
+      <h2>35</h2>
+      <sub>profile · NLP · net</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-<sub><b>03 &nbsp;·&nbsp; MODEL PERFORMANCE TABLE (FROM ACTIVE ARTIFACT)</b></sub>
-
-Active artifact: **`v20261118-164838`**
-
-| Model | Accuracy | Precision | Recall | F1-Score | AUC-ROC | Notes |
-|---|---:|---:|---:|---:|---:|---|
-| **Random Forest** | **0.9444** | **0.9382** | **0.9197** | **0.9289** | **0.9410** | 300 trees · top baseline |
-| **SVM (RBF)** | 0.9210 | 0.9148 | 0.8924 | 0.9034 | 0.9272 | `C=3`, `gamma=scale` |
-| **Pure-NumPy LSTM** | 0.9336 | 0.9310 | 0.9078 | 0.9192 | 0.9358 | 8-week window · early-stop epoch 31 |
-| **Hybrid Ensemble** | **0.9440** | **0.9390** | **0.9205** | **0.9295** | **0.9420** | AUC-weighted fusion · 147 ms |
-
-<sub>Labels include a deliberate <b>6% flip noise ceiling</b> (~94% theoretical max) so any 99%+ claim would be flagged as leakage rather than success.</sub>
-
----
-
-<sub><b>04 &nbsp;·&nbsp; SYSTEM ARCHITECTURE (END-TO-END PIPELINE)</b></sub>
+<sub><b>02 &nbsp;·&nbsp; LIVE SCANNING PIPELINE (`demo.scanner.bot` MODAL)</b></sub>
 
 ```mermaid
 %%{init: {
@@ -144,44 +90,26 @@ Active artifact: **`v20261118-164838`**
     'primaryTextColor': '#E6EDF3',
     'primaryBorderColor': '#38BDF8',
     'lineColor': '#38BDF8',
-    'secondaryColor': '#161B22',
+    'secondaryColor': '#111827',
     'tertiaryColor': '#070B12',
     'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
   }
 }}%%
-flowchart LR
-  subgraph IN["01 · COLLECTION"]
-    A1["Simulated / Graph CSV Collector<br/>31–35 fields"]
-    A2["SNAP/PAN-shaped Corpus<br/>seed 42 · 12k default"]
-  end
-
-  subgraph FE["02 · 35-FEATURE ENGINE (TABLE 2)"]
-    B1["Profile & Behavioural"]
-    B2["Network & Graph"]
-    B3["NLP · Roman Urdu / Hindi / Pashto<br/>code-switching aware"]
-    B4["SMOTE + 70/15/15 Split"]
-  end
-
-  subgraph ML["03 · MODEL ZOO (SO3)"]
-    C1["Random Forest (300 trees)"]
-    C2["SVM RBF (C=3, γ=scale)"]
-    C3["Pure-NumPy LSTM (BPTT+Adam)"]
-    C4["AUC-Weighted Ensemble"]
-  end
-
-  subgraph OUT["04 · SCORING & ALERTS (TABLES 3 & 5)"]
-    D1["0–100 Risk Gauge"]
-    D2["Dashboard · SMTP Email · Twilio SMS"]
-    D3["Audit Log · REST API · CSV Export"]
-  end
-
-  IN --> FE --> ML --> OUT
+flowchart TD
+  P0["demo.scanner.bot<br/>facebook.com/demo.scanner.bot"] --> S1["01 · Fetching profile metadata<br/>Graph / CSV / API · 11 fields accepted"]
+  S1 --> S2["02 · Extracting 35 features<br/>profile · behaviour · network · NLP"]
+  S2 --> S3["03 · Random Forest inference<br/>300 trees · P(fake) = 0.7399"]
+  S3 --> S4["04 · SVM (RBF kernel) inference<br/>C=3, gamma=scale · P(fake) = 0.7546"]
+  S4 --> S5["05 · LSTM sequence analysis<br/>8-week window · P(fake) = 0.9306 · early-stopped epoch 31"]
+  S5 --> S6["06 · Ensemble fusion & risk scoring<br/>AUC-weighted · 85.8 / 100 · FAKE · HIGH RISK"]
+  S6 --> S7["07 · Alert policy evaluation<br/>Table-3 tiering · Email alert to admin · temporarily restricted"]
 
   classDef cyan fill:#0D1117,stroke:#38BDF8,color:#E6EDF3
   classDef violet fill:#19142B,stroke:#8B5CF6,color:#E6EDF3
-  classDef green fill:#0B2922,stroke:#10B981,color:#E6EDF3
   classDef red fill:#2A1218,stroke:#F43F5E,color:#E6EDF3
+  classDef amber fill:#261B07,stroke:#F59E0B,color:#E6EDF3
 
-  class A1,A2,B1,B2,B3,B4 cyan
-  class C1,C2,C3,C4 violet
-  class D1,D2,D3 green
+  class P0,S1,S2 cyan
+  class S3,S4,S5 violet
+  class S6 red
+  class S7 amber
